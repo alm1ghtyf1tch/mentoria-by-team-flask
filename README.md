@@ -24,6 +24,7 @@ Core pages & flows
 Distinctive feature — Mentoria Compass
 
 A visible recommendation engine that:
+
 - Uses onboarding profile (grade, interests, goals, timezone) to compute a match score for opportunities and courses.
 - Produces a "Best Next Action" card with reason tags and urgency.
 - Generates a simple personalized roadmap by grade level and goals.
@@ -53,4 +54,4 @@ This project is ready to push to a remote repository. The project includes `.vsc
 
 Contact
 
-This demo was prepared for the Mentoria hackathon MVP. Explore the app and let me know if you want a short recorded walkthrough or a slide deck export (I can generate a slide-ready outline next).
+This demo was prepared for the Mentoria hackathon MVP. Contact @psiblades9 or @mirlan on telegram for contact and questions.
